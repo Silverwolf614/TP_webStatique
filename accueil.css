@@ -1,12 +1,17 @@
+html {
+    font-size: 20px;
+    background-color: #C1AE9F;
+}
+
+
 body {
- margin: 0;
- font-size: 100%;
- }
+    margin: 0;
+    font-size: 100%;
+}
 
 h1 {
- margin-top: 0;
  font-size: 200%; 
- color: red; 
+ color: #D4AF37; 
  text-align: center;
  }
 
@@ -29,6 +34,10 @@ li {
     display: flex;
     justify-content: flex-end; 
     background-color: #2c3035;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
 }
 
 a:hover {
@@ -56,20 +65,49 @@ a:hover {
     background-repeat: no-repeat;
     background-size: cover;
     padding-bottom: 40px;
+    margin-top: 60px;
 }
 
 .intro p{
     max-width: 800px;
     margin: 20px auto;
+    
 }
-
-.aspect {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+.aspect_group {
     background-color: #385B91;
 }
-.description h3{
+.aspect {
+    display: grid;
+    gap: 20px;
+    background-color: #385B91;
+    padding: 20px 20px;
+    border-radius: 20px;
+    border: 2px solid white;
+}
+
+@media (min-width: 768px) {
+    .aspect {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px){
+    .description {
+        grid-row: 1;
+    }
+    .images {
+        grid-row: 2;
+    }
+    .aspect {
+        grid-template-rows: 1fr 1fr;
+    }
+    body {
+        font-size: 150%;
+    }
+
+}
+
+.description h2 {
     text-align: center;
 }
 
@@ -79,13 +117,14 @@ a:hover {
     margin: 20px auto;
 }
 
+
 .images {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     gap: 20px;
-    width: 80%;
-    max-width: 600px;      
+    width: 100%;
+    
 }
 
 .image {
@@ -94,9 +133,11 @@ a:hover {
     width: 100%;
     height: auto;
     object-fit: cover;
+    border-radius: 16px;
+    border: 2px, solid, gray;
 }
 
-.footer {
+footer {
     background-color: black;
     color: white;
 }
