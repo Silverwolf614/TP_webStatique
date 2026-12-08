@@ -1,0 +1,157 @@
+html {
+    font-size: 20px;
+    background-color: #e4dccb;
+}
+
+
+body {
+    margin: 0;
+    font-size: 100%;
+}
+
+h1 {
+ font-size: 200%; 
+ color: #D4AF37; 
+ text-align: center;
+ }
+
+li {
+    font-family: "Lucida Console", "Courier New", monospace;
+}
+
+.menu ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.menu a {
+    color:white;
+    text-decoration: none;
+}
+
+.menu img {
+    height: 40px;
+    width: auto;
+    margin-left: 10px;
+}
+#logo {
+    margin-left: 5px;
+}
+.menu{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    /*Un couleur à tester #D5C9B4*/
+    background-color: #454D59;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+}
+
+a:hover {
+ color: #0A1128;
+ text-decoration: none;
+}
+
+.bouton{
+    display: inline-block;
+    background-color: #b49a65;
+    padding: 12px 32px;
+    border-radius: 40px;
+    color: white;
+    text-decoration: none;
+}
+
+.p1 {
+    text-align: center;
+}
+
+.intro{
+    margin: 0;
+    background-image: url(images/loginbackground.webp);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-bottom: 40px;
+    padding-top: 60px;
+}
+
+.intro p{
+    max-width: 800px;
+    margin: 20px auto;
+    
+}
+
+.aspect {
+    display: grid;
+    gap: 5px;
+    background-color: #f5f1e8;
+    padding: 20px 20px;
+}
+
+@media (min-width: 768px) {
+    .aspect {
+        grid-template-rows: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px){
+    .description {
+        grid-row: 1;
+    }
+    .images {
+        grid-row: 2;
+    }
+
+    body {
+        font-size: 150%;
+    }
+
+}
+
+.description h2 {
+    text-align: center;
+}
+
+.description p {
+    margin-left: 10%;
+    margin: 20px auto;
+}
+
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 20px;
+    width: 100%;
+    background-color: #e4dccb;
+    padding: 15px;
+    border-radius: 16px;
+    
+    
+}
+
+.image {
+    grid-column: span 1;
+    grid-row: span 1;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 2px, solid, gray;
+    transition: transform 0.3 ease;
+}
+.image:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: black;
+    color: white;
+}
+footer ul {
+    margin: 0;
+}
