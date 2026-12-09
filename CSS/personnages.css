@@ -10,11 +10,6 @@ body {
     font-size: 100%;
 }
 
-h1 {
- font-size: 200%; 
- color: #D4AF37; 
- text-align: center;
- }
 
 li {
     font-family: "Lucida Console", "Courier New", monospace;
@@ -44,7 +39,7 @@ li {
     display: flex;
     justify-content: space-between; 
     align-items: center;
-    /*Un couleur à tester #D5C9B4*/
+    /*Un couleur Ã  tester #D5C9B4*/
     background-color: #454D59;
     position: fixed;
     top: 0;
@@ -72,17 +67,15 @@ a:hover {
 
 .intro{
     margin: 0;
-    background-image: url(images/loginbackground.webp);
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
     padding-bottom: 40px;
     padding-top: 60px;
+    text-align: center;
 }
 
 .intro p{
     max-width: 800px;
     margin: 20px auto;
+    
     
 }
 
@@ -97,7 +90,7 @@ a:hover {
 @media (max-width: 768px){
 
     body {
-        font-size: 150%;
+        font-size: 120%;
     }
 
 }
@@ -109,7 +102,8 @@ a:hover {
 }
 
 .description p {
-    margin-left: 10%;
+    max-width: 1200px;
+    text-align: center;
     margin: 20px auto;
 }
 
@@ -130,24 +124,49 @@ a:hover {
     object-fit: cover;
     border-radius: 16px;
     border: 2px, solid, gray;
-    transition: transform 0.3 ease;
+    
 }
-.image:hover {
-    transform: scale(1.05);
-}
+
 .carte{
     padding-left: 5px;
     padding-right: 10px;
     background-color: #e4dccb;
     border-radius: 16px;
+    align-items: center;
+    transition: transform 0.3 ease;
+}
+.carte:hover {
+    transform: scale(1.01);
+}
+.carte h3 {
+    text-align: center;
+    margin: 0;
+}
+.carte p{
+    background-color: #f5f1e8;
+    font-size: 16px;
+    border-radius: 5px;
+    padding: 5px;
 }
 .images summary{
     list-style: none;
     position: relative;
 }
+
 .indicateur {
-    background-color: #2C3035;
+    cursor: pointer;
+    color: #ffffff;
+    padding: 5px, 5px;
+    text-align: center;
 }
+
+.indicateur span {
+    border-radius: 5px;
+}
+.indicateur span:hover{
+    color: #000000;
+}
+
 .presentation {
     font-size: 24px;
     margin: 0;
@@ -162,6 +181,7 @@ a:hover {
 .presentation p{
     margin: 0;
     font-size: 16px;
+    
 }
 
 footer {
