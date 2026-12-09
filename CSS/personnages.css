@@ -135,11 +135,18 @@ a:hover {
 .image:hover {
     transform: scale(1.05);
 }
-.images summary {
+.carte{
     padding-left: 5px;
     padding-right: 10px;
     background-color: #e4dccb;
     border-radius: 16px;
+}
+.images summary{
+    list-style: none;
+    position: relative;
+}
+.indicateur {
+    background-color: #2C3035;
 }
 .presentation {
     font-size: 24px;
