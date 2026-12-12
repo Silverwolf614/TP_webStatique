@@ -4,9 +4,10 @@
 
     	<meta charset="UTF-8">
     	<title>Genshin</title>
-		<link rel="icon" type="image/png" href="images/favicon.png">
+		<link rel="icon" type="image/png" href="illustration/favicon.png">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-    	<link href="CSS/histoire.css" rel="stylesheet" media="screen">
+    	<link href="CSS/common.css" rel="stylesheet" media="screen">
+		<link href="CSS/histoire.css" rel="stylesheet" media="screen">
 	 	<!-- J'ai repris le fichier de TP2 come base, donc dans le fichier css
 			peut être il reste des styles non utilisés, donc tkt pas si tu vois
 			un style et tu ne le trouve pas dans l'affichage  -->
@@ -21,38 +22,41 @@
 			<a href="accueil.html"><img src="images/GI_Logo.webp"></a>
 
 			<ul>
-				<li><a href="">Acceuil</a></li>
 				<li><a href="regions.html">Régions</a></li>
 				<li><a href="personnages.html">Personnages</a></li>
-				<li><a href="">Histoire</a></li>
+				<li><a href="histoire.html">Histoire</a></li>
+				<li><a href="">A propos</a></li>
 			</ul>
 
 		</header>
 		
 		<div class="intro">
-			<h1>Genshin Impact</h1>
+			<h1>L'histoire de Teyvat</h1>
 			<p>
-				Genshin Impact est un jeu vidéo de type action-RPG 
-				en monde ouvert, développé par miHoYo et sorti le 28 
-				septembre 2020. Le joueur incarne un voyageur explorant
-				le monde fantastique de Teyvat à la recherche de
-				son frère ou de sa sœur. Le jeu combine exploration, 
-				combats basés sur les réactions élémentaires, 
-				développement des personnages et découverte d'un 
-				univers riche en histoires et en cultures.
+				Découvrez les différentes étapes du voyage.
 			</p>
+			<div class="sommaire">
+				<a href="#mondstadt">Mondstadt</a>
+				<a href="#liyue">Liyue</a>
+				<a href="#inazuma">Inazuma</a>
+				<a href="#sumeru">Sumeru</a>
+				<a href="#fontaine">Fontaine</a>
+				<a href="#natlan">Natlan</a>
+				<a href="#nodkrai">Nod-krai</a>
+				<a href="#snezhnaya">Snezhnaya</a>
+			</div>
 
         </div>
 		<div class="timeline">
 
-            <div class="aspect">
+            <div class="chapitre" id="mondstadt">
 				<div class="titre">
-					<h2>PROLOGUE MONDSTADT</h2>
-					<h3>Le Voyageur qui attrapa le vent</h3>
+					<h2>PROLOGUE·MONDSTADT</h2>
+					<h3>Sur les traces du nomade</h3>
 					<hr>
 				</div>
 				
-                <img src="images/fontaine.jpg" alt="paysage de Fontaine" class="image img_global">
+                <img src="images/regions/mondstadt.webp" alt="Mondstadt" class="image image-introduction">
                 
 				<p class="description">Le voyage commence à Mondstadt, la cité de la liberté, protégée par Barbatos,
 					 l'Archon Anémo. Accompagné de Paimon, le Voyageur part à la recherche de son frère ou de sa sœur 
@@ -69,188 +73,315 @@
 						Signora, membre des Fatui. Le Voyageur poursuit alors son périple vers Liyue, dans 
 						l'espoir d'obtenir de nouvelles informations sur son proche disparu.</p>
 				</div>
-				<div class="images">
-				<img src="images/fontaine.jpg" alt="paysage de Fontaine" class="image">
-				<img src="images/liyue.jpg" alt="Paysage de Liyue" class="image">
+				<div class="illustration">
+					<figure>
+						<img src="images/histoires/Mondstadt_histoire1.webp" alt="Venti face au dragon Dvalin" class="image">
+						<figcaption>Venti et le dragon Dvalin</figcaption>
+					</figure>
+					<figure>
+						<img src="images/histoires/Mondstadt_histoire2.webp" alt="Les ruines de l'antre de Stormterror" class="image">
+						<figcaption>L'antre de Stormterror</figcaption>
+					</figure>
 				</div>
 			</div>
-			<div class="aspect">
+
+			<div class="chapitre" id="liyue">
 				<div class="titre">
-					<h2>PROLOGUE MONDSTADT</h2>
-					<h3>Le Voyageur qui attrapa le vent</h3>
+					<h2>CHAPITRE I·LIYUE</h2>
+					<h3>Adieu à l'Exuvia</h3>
 					<hr>
 				</div>
 				
-                <img src="images/fontaine.jpg" alt="paysage de Fontaine" class="image">
+                <img src="images/regions/liyue.jpg" alt="Liyue" class="image">
                 
-				<p class="description">Le voyage commence à Mondstadt, la cité de la liberté, protégée par Barbatos,
-					 l'Archon Anémo. Accompagné de Paimon, le Voyageur part à la recherche de son frère ou de sa sœur 
-					 disparu(e). Cependant, la région est menacée par un mystérieux dragon nommé Dvalin.</p>
+				<p class="description">Le Voyageur poursuit son périple à Liyue, la nation des contrats, 
+					gouvernée par Rex Lapis, l'Archon Géo. Alors qu'il assiste à la cérémonie annuelle de
+					 l'Invocation, la divinité semble être mystérieusement assassinée. Soupçonné d'être 
+					 impliqué dans cette affaire, le Voyageur se retrouve au cœur d'une crise qui menace
+					  l'avenir de Liyue.</p>
  
 				<div class="resume">
 					<h3>Résumé de l'histoire</h3>
-					<p>À son arrivée à Mondstadt, le Voyageur découvre que Dvalin, autrefois protecteur de 
-						la cité, est devenu hostile sous l'influence de l'Ordre de l'Abîme. Avec l'aide de Venti, Jean et 
-						Diluc, il tente de libérer le dragon de la corruption qui le tourmente.
+					<p>Avec l'aide de Tartaglia, membre des Fatui, le Voyageur rencontre les Adeptes et participe 
+						aux préparatifs de la cérémonie des funérailles aux côtés de Zhongli. Cependant, Tartaglia 
+						cherche à s'emparer de la Gnose de l'Archon Géo. Ne parvenant pas à la trouver, il libère 
+						Osial, un ancien dieu scellé sous les eaux, afin de forcer Rex Lapis à se manifester.
 						<br>
-						Au terme de leur aventure, ils parviennent à purifier Dvalin et à rétablir la paix à Mondstadt. 
-						Cependant, Venti, qui n'est autre que Barbatos, l'Archon Anémo, se fait dérober sa Gnose par
-						Signora, membre des Fatui. Le Voyageur poursuit alors son périple vers Liyue, dans 
-						l'espoir d'obtenir de nouvelles informations sur son proche disparu.</p>
+						Face à cette menace, les Adeptes et les Sept Étoiles de Liyue s'unissent pour protéger la 
+						cité. Grâce au sacrifice de la Chambre de Jade par Ningguang, Osial est vaincu.
+						<br>
+						Le Voyageur découvre finalement que Zhongli est en réalité Rex Lapis. Celui-ci avait organisé
+						 sa propre disparition afin de vérifier si Liyue était capable de prospérer sans la protection
+						  de son dieu. Convaincu que les humains peuvent désormais prendre en main leur propre destin,
+						   il renonce à son rôle d'Archon et remet sa Gnose à Signora.</p>
+				</div>
+
+				<div class="illustration">
+					<figure>
+						<img src="images/histoires/Liyue_histoire1.webp" alt="Le corps de Rex Lapis tombé au sol" class="image">
+						<figcaption>La chute de Rex Lapis</figcaption>
+					</figure>
+					<figure>
+						<img src="images/histoires/Liyue_histoire2.webp" alt="Osial émergeant des eaux" class="image">
+						<figcaption>Le réveil d'Osial</figcaption>
+					</figure>
+				</div>
+
+			</div>
+			<div class="chapitre" id="inazuma">
+				<div class="titre">
+					<h2>CHAPITRE II·INAZUMA</h2>
+					<h3>Omniprésence</h3>
+					<hr>
+				</div>
+				
+                <img src="images/regions/inazuma.jpg" alt="Inazuma" class="image">
+                
+				<p class="description">Le Voyageur arrive à Inazuma, la nation de l'éternité, gouvernée par la Shogun Raiden,
+					 l'Archon Électro. Dans sa quête d'éternité, celle-ci a fermé les frontières du pays et instauré le décret
+					  de saisie des Œils divins. Ces décisions ont provoqué le mécontentement de la population et entraîné une 
+					  guerre civile entre le shogunat et la résistance.</p>
+ 
+				<div class="resume">
+					<h3>Résumé de l'histoire</h3>
+					<p>D'abord réticent à intervenir dans les conflits d'Inazuma, le Voyageur découvre les conséquences du 
+						décret de saisie des Œils divins sur la population. Après avoir sauvé Thoma d'une cérémonie de confiscation,
+						 il affronte la Shogun Raiden avant de rejoindre la résistance dirigée par Sangonomiya Kokomi.
+						<br>
+						Le Voyageur découvre que les Fatui manipulent le conflit et fournissent des pouvoirs dangereux aux soldats 
+						de la résistance. Avec l'aide de Yae Miko, il parvient finalement à affronter Ei, la véritable Archon Électro,
+						 qui s'est isolée du monde pour poursuivre son idéal d'éternité.
+						<br>
+						Soutenu par les aspirations du peuple d'Inazuma, le Voyageur réussit à remettre en question la conception de
+						 l'éternité d'Ei. Celle-ci accepte finalement d'abolir le décret de saisie des Œils divins, permettant à la 
+						 nation de retrouver progressivement la paix.</p>
+				</div>
+				<div class="illustration">
+					<figure>
+						<img src="images/histoires/Inazuma_histoire1.png" alt="La statue du Dieu omniprésent à Inazuma" class="image">
+						<figcaption>La statue du Dieu omniprésent</figcaption>
+					</figure>
+					<figure>
+						<img src="images/histoires/Inazuma_histoire2.webp" alt="La Shogun Raiden brandissant son épée" class="image">
+						<figcaption>La puissance de la Shogun Raiden</figcaption>
+					</figure>
 				</div>
 			</div>
-			<div class="aspect">
+			<div class="chapitre" id="sumeru">
 				<div class="titre">
-					<h2>PROLOGUE MONDSTADT</h2>
-					<h3>Le Voyageur qui attrapa le vent</h3>
+					<h2>CHAPITRE III·SUMERU</h2>
+					<h3>Vérité du Purana</h3>
 					<hr>
 				</div>
 				
-                <img src="images/fontaine.jpg" alt="paysage de Fontaine" class="image">
+                <img src="images/regions/sumeru.webp" alt="Sumeru" class="image">
                 
-				<p class="description">Le voyage commence à Mondstadt, la cité de la liberté, protégée par Barbatos,
-					 l'Archon Anémo. Accompagné de Paimon, le Voyageur part à la recherche de son frère ou de sa sœur 
-					 disparu(e). Cependant, la région est menacée par un mystérieux dragon nommé Dvalin.</p>
+				<p class="description">Le Voyageur arrive à Sumeru, la nation de la sagesse, protégée par Nahida, l'Archon Dendro.
+					 Cependant, le pouvoir est principalement détenu par les sages de l'Académie, qui utilisent l'Akasha, un système 
+					 permettant de partager les connaissances. Peu après son arrivée, le Voyageur découvre que les sages préparent 
+					 secrètement un projet qui menace la liberté de la population.</p>
  
 				<div class="resume">
 					<h3>Résumé de l'histoire</h3>
-					<p>À son arrivée à Mondstadt, le Voyageur découvre que Dvalin, autrefois protecteur de 
-						la cité, est devenu hostile sous l'influence de l'Ordre de l'Abîme. Avec l'aide de Venti, Jean et 
-						Diluc, il tente de libérer le dragon de la corruption qui le tourmente.
+					<p>Lors du festival de Sabzeruz, le Voyageur se retrouve prisonnier d'une boucle de rêves orchestrée par l'Académie.
+						 Avec l'aide de Nahida, il parvient à briser cette boucle et découvre que les sages exploitent les rêves de 
+						 la population afin de créer un nouveau dieu en collaboration avec les Fatui.
 						<br>
-						Au terme de leur aventure, ils parviennent à purifier Dvalin et à rétablir la paix à Mondstadt. 
-						Cependant, Venti, qui n'est autre que Barbatos, l'Archon Anémo, se fait dérober sa Gnose par
-						Signora, membre des Fatui. Le Voyageur poursuit alors son périple vers Liyue, dans 
-						l'espoir d'obtenir de nouvelles informations sur son proche disparu.</p>
+						Avec l'aide d'Alhaitham, de Cyno et de leurs compagnons, le Voyageur organise la libération de Nahida, emprisonnée 
+						par les sages depuis sa naissance. Ensemble, ils parviennent à vaincre Scaramouche, transformé en divinité artificielle.
+						<br>
+						Nahida et le Voyageur découvrent ensuite que les connaissances interdites menacent Irminsul, l'arbre qui conserve les
+						 informations et les souvenirs du monde. Pour éliminer cette corruption, Nahida efface toute trace de l'ancienne Archon
+						  Dendro, Rukkhadevata, d'Irminsul. Le monde entier oublie alors son existence, à l'exception du Voyageur. Nahida prend
+						   enfin pleinement sa place en tant qu'Archon de Sumeru.</p>
+				</div>
+				<div class="illustration">
+					<figure>
+						<img src="images/histoires/Sumeru_histoire1.webp" alt="Nahida enfermée dans une sphère" class="image">
+						<figcaption>Nahida emprisonnée par l'Académie</figcaption>
+					</figure>
+					<figure>
+						<img src="images/histoires/Sumeru_histoire2.webp" alt="Irminsul illuminé de rose" class="image">
+						<figcaption>Irminsul, l'arbre des connaissances</figcaption>
+					</figure>
 				</div>
 			</div>
-			<div class="aspect">
+			<div class="chapitre" id="fontaine">
 				<div class="titre">
-					<h2>PROLOGUE MONDSTADT</h2>
-					<h3>Le Voyageur qui attrapa le vent</h3>
+					<h2>CHAPITRE IV·FONTAINE</h2>
+					<h3>Mascarade des coupables</h3>
 					<hr>
 				</div>
 				
-                <img src="images/fontaine.jpg" alt="paysage de Fontaine" class="image">
+                <img src="images/regions/fontaine.webp" alt="Fontaine" class="image">
                 
-				<p class="description">Le voyage commence à Mondstadt, la cité de la liberté, protégée par Barbatos,
-					 l'Archon Anémo. Accompagné de Paimon, le Voyageur part à la recherche de son frère ou de sa sœur 
-					 disparu(e). Cependant, la région est menacée par un mystérieux dragon nommé Dvalin.</p>
+				<p class="description">Le Voyageur arrive à Fontaine, la nation de la justice, gouvernée par Furina, l'Archon Hydro. Dans cette
+					 région, les procès sont de véritables spectacles publics, dont les verdicts sont rendus à l'aide d'une mystérieuse machine 
+					 appelée l'Oratrice. Cependant, une ancienne prophétie annonce que les habitants de Fontaine seront dissous dans les eaux,
+					  ne laissant que leur Archon pleurer sur son trône.</p>
  
 				<div class="resume">
 					<h3>Résumé de l'histoire</h3>
-					<p>À son arrivée à Mondstadt, le Voyageur découvre que Dvalin, autrefois protecteur de 
-						la cité, est devenu hostile sous l'influence de l'Ordre de l'Abîme. Avec l'aide de Venti, Jean et 
-						Diluc, il tente de libérer le dragon de la corruption qui le tourmente.
+					<p>Au cours de son séjour à Fontaine, le Voyageur enquête sur une série de disparitions et découvre que les habitants peuvent
+						 se dissoudre au contact de l'eau de la Mer primordiale. Alors que les événements annoncés par la prophétie commencent 
+						 à se réaliser, Furina est finalement traduite en justice.
 						<br>
-						Au terme de leur aventure, ils parviennent à purifier Dvalin et à rétablir la paix à Mondstadt. 
-						Cependant, Venti, qui n'est autre que Barbatos, l'Archon Anémo, se fait dérober sa Gnose par
-						Signora, membre des Fatui. Le Voyageur poursuit alors son périple vers Liyue, dans 
-						l'espoir d'obtenir de nouvelles informations sur son proche disparu.</p>
+						Le procès révèle que Furina n'est que la partie humaine de Focalors, la véritable Archon Hydro. Pendant cinq cents ans, 
+						elle a joué le rôle d'une divinité afin de dissimuler le plan de Focalors, qui cherchait à sauver Fontaine en trompant 
+						l'ordre divin.
+						<br>
+						Grâce à l'énergie accumulée par l'Oratrice, Focalors se sacrifie et détruit le trône divin de l'Archon Hydro, restituant 
+						ainsi son autorité à Neuvillette, le Dragon souverain Hydro. Celui-ci utilise son pouvoir pour transformer les habitants 
+						de Fontaine en véritables humains.
+						<br>
+						Bien que Fontaine soit submergée conformément à la prophétie, ses habitants survivent. Furina est enfin libérée de son 
+						rôle après cinq siècles de solitude et de souffrance.</p>
+				</div>
+				<div class="illustration">
+					<figure>
+						<img src="images/histoires/Fontaine_histoire1.png" alt="L'Oratrice au centre de l'Opéra Épiclèse" class="image">
+						<figcaption>L'Oratrice mécanique d'analyse cardinale</figcaption>
+					</figure>
+					<figure>
+						<img src="images/histoires/Fontaine_histoire2.webp" alt="Focalors sous une lame suspendue" class="image">
+						<figcaption>Le sacrifice de Focalors</figcaption>
+					</figure>
 				</div>
 			</div>
-			<div class="aspect">
+			<div class="chapitre" id="natlan">
 				<div class="titre">
-					<h2>PROLOGUE MONDSTADT</h2>
-					<h3>Le Voyageur qui attrapa le vent</h3>
+					<h2>CHAPITRE V·NATLAN</h2>
+					<h3>Ode à la résurrection incandescente</h3>
 					<hr>
 				</div>
 				
-                <img src="images/fontaine.jpg" alt="paysage de Fontaine" class="image">
+                <img src="images/regions/natlan.webp" alt="Natlan" class="image">
                 
-				<p class="description">Le voyage commence à Mondstadt, la cité de la liberté, protégée par Barbatos,
-					 l'Archon Anémo. Accompagné de Paimon, le Voyageur part à la recherche de son frère ou de sa sœur 
-					 disparu(e). Cependant, la région est menacée par un mystérieux dragon nommé Dvalin.</p>
+				<p class="description">Le Voyageur arrive à Natlan, la nation de la guerre, dirigée par Mavuika,
+					 l'Archon Pyro. Depuis plusieurs siècles, les six tribus de Natlan luttent contre les forces 
+					 de l'Abîme. Grâce à leurs traditions et au pouvoir de la Flamme sacrée, les habitants peuvent
+					  ramener à la vie certains guerriers tombés au combat. Cependant, la menace de l'Abîme devient 
+					  de plus en plus importante, mettant en péril la survie de la nation.</p>
  
 				<div class="resume">
 					<h3>Résumé de l'histoire</h3>
-					<p>À son arrivée à Mondstadt, le Voyageur découvre que Dvalin, autrefois protecteur de 
-						la cité, est devenu hostile sous l'influence de l'Ordre de l'Abîme. Avec l'aide de Venti, Jean et 
-						Diluc, il tente de libérer le dragon de la corruption qui le tourmente.
+					<p>À son arrivée à Natlan, le Voyageur découvre que Mavuika prépare depuis cinq cents ans un plan 
+						destiné à vaincre définitivement l'Abîme. Pour accomplir ce plan, elle doit réunir six héros 
+						représentant les différentes tribus de Natlan.
 						<br>
-						Au terme de leur aventure, ils parviennent à purifier Dvalin et à rétablir la paix à Mondstadt. 
-						Cependant, Venti, qui n'est autre que Barbatos, l'Archon Anémo, se fait dérober sa Gnose par
-						Signora, membre des Fatui. Le Voyageur poursuit alors son périple vers Liyue, dans 
-						l'espoir d'obtenir de nouvelles informations sur son proche disparu.</p>
+						Lorsque l'Abîme lance une invasion massive, les habitants de Natlan s'unissent pour défendre
+						 leur territoire. Grâce à l'éveil des six héros, Mavuika parvient à libérer une puissance 
+						 considérable et à repousser l'invasion.
+						<br>
+						Le Voyageur et Mavuika affrontent ensuite la source de cette menace au cœur du Royaume de la nuit.
+						 Leur victoire met fin à des siècles de lutte contre l'Abîme. Cependant, Mavuika doit payer de
+						  sa vie le prix du pouvoir qu'elle a utilisé.
+						<br>
+						Le Capitaine, l'un des Exécuteurs des Fatui, intervient alors et offre sa propre vie à la place
+						 de celle de Mavuika. Son sacrifice permet également aux âmes des soldats qu'il portait en lui
+						  de trouver enfin le repos. Natlan entre ainsi dans une nouvelle ère, libérée de la menace qui 
+						  pesait sur elle depuis des siècles.</p>
+				</div>
+				<div class="illustration">
+					<figure>
+						<img src="images/histoires/Natlan_histoire1.webp" alt="Les six héros de Natlan réunis" class="image">
+						<figcaption>La réunion des six héros</figcaption>
+					</figure>
+					<figure>
+						<img src="images/histoires/Natlan_histoire2.jpg" alt="Le Capitaine assis sur un trône" class="image">
+						<figcaption>Le sacrifice du Capitaine</figcaption>
+					</figure>
 				</div>
 			</div>
-			<div class="aspect">
+			<div class="chapitre" id="nodkrai">
 				<div class="titre">
-					<h2>PROLOGUE MONDSTADT</h2>
-					<h3>Le Voyageur qui attrapa le vent</h3>
+					<h2>NOD-KRAI</h2>
+					<h3>Chant de l'astre de la nuit</h3>
 					<hr>
 				</div>
 				
-                <img src="images/fontaine.jpg" alt="paysage de Fontaine" class="image">
+                <img src="images/regions/nodkrai.jpg" alt="Nod-krai" class="image">
                 
-				<p class="description">Le voyage commence à Mondstadt, la cité de la liberté, protégée par Barbatos,
-					 l'Archon Anémo. Accompagné de Paimon, le Voyageur part à la recherche de son frère ou de sa sœur 
-					 disparu(e). Cependant, la région est menacée par un mystérieux dragon nommé Dvalin.</p>
+				<p class="description">Le Voyageur poursuit son périple à Nod-Krai, une région autonome située au sud de Snezhnaya.
+					 Cette terre abrite une mystérieuse énergie ancestrale appelée kuuvahki, étroitement liée à la lune. Attirées
+					  par cette puissance, de nombreuses factions s'y rassemblent, tandis que les Fatui poursuivent leurs propres 
+					  ambitions. Le Voyageur y rencontre Columbina, une ancienne Exécutrice des Fatui vénérée comme la Déesse de 
+					  la lune.</p>
  
 				<div class="resume">
 					<h3>Résumé de l'histoire</h3>
-					<p>À son arrivée à Mondstadt, le Voyageur découvre que Dvalin, autrefois protecteur de 
-						la cité, est devenu hostile sous l'influence de l'Ordre de l'Abîme. Avec l'aide de Venti, Jean et 
-						Diluc, il tente de libérer le dragon de la corruption qui le tourmente.
+					<p>Au cours de son aventure à Nod-Krai, le Voyageur découvre les secrets des trois anciennes lunes de Teyvat.
+						 Alors que Columbina cherche à retrouver son véritable foyer, Dottore, l'un des Exécuteurs des Fatui,
+						  tente de s'emparer du pouvoir des trois lunes afin d'établir un nouvel ordre mondial.
 						<br>
-						Au terme de leur aventure, ils parviennent à purifier Dvalin et à rétablir la paix à Mondstadt. 
-						Cependant, Venti, qui n'est autre que Barbatos, l'Archon Anémo, se fait dérober sa Gnose par
-						Signora, membre des Fatui. Le Voyageur poursuit alors son périple vers Liyue, dans 
-						l'espoir d'obtenir de nouvelles informations sur son proche disparu.</p>
+						Lors d'une cérémonie destinée à permettre à Columbina de rejoindre la lune, Dottore intervient et s'empare
+						 de deux essences lunaires. Columbina disparaît alors dans le reflet de la lune, un espace mystérieux où le 
+						 temps s'écoule à rebours.
+						<br>
+						Face à cette menace, les différentes factions de Nod-Krai unissent leurs forces. Grâce à l'aide de ses compagnons
+						 et au sacrifice de Sandrone, Columbina retrouve ses pleins pouvoirs et revient en Teyvat. Ensemble, ils parviennent
+						  à vaincre Dottore et à mettre fin à son projet.
+						<br>
+						Après ces événements, Columbina accompagne le Voyageur sur la Lune de givre, où celui-ci retrouve enfin son vaisseau 
+						spatial. Il découvre ainsi de nouveaux éléments concernant son arrivée en Teyvat et le rôle de l'ordre divin dans 
+						son voyage.</p>
+				</div>
+				<div class="illustration">
+					<figure>
+						<img src="images/histoires/Nodkrai_histoire1.webp" alt="Une installation des Fatui" class="image">
+						<figcaption>L'installation des Fatui</figcaption>
+					</figure>
+					<figure>
+						<img src="images/histoires/Nodkrai_histoire2.webp" alt="La surface de la Lune" class="image">
+						<figcaption>Un voyage à la surface de la Lune</figcaption>
+					</figure>
 				</div>
 			</div>
-			<div class="aspect">
+			<div class="chapitre" id="snezhnaya">
 				<div class="titre">
-					<h2>PROLOGUE MONDSTADT</h2>
-					<h3>Le Voyageur qui attrapa le vent</h3>
+					<h2>CHAPITRE VII·SNEZHNAYA</h2>
+					<h3>Terres de neige</h3>
 					<hr>
 				</div>
 				
-                <img src="images/fontaine.jpg" alt="paysage de Fontaine" class="image">
+                <img src="images/regions/snezhnaya.webp" alt="Snezhnaya" class="image image-introduction">
                 
-				<p class="description">Le voyage commence à Mondstadt, la cité de la liberté, protégée par Barbatos,
-					 l'Archon Anémo. Accompagné de Paimon, le Voyageur part à la recherche de son frère ou de sa sœur 
-					 disparu(e). Cependant, la région est menacée par un mystérieux dragon nommé Dvalin.</p>
+				<p class="description">Le Voyageur arrive à Snezhnaya, la nation de glace gouvernée par la Tsarine, l'Archon Cryo. 
+					Berceau des Fatui, cette nation prépare depuis longtemps une rébellion contre l'ordre divin. Alors que les véritables 
+					intentions de la Tsarine se dévoilent progressivement, le conflit entre les humains et les puissances célestes prend 
+					une ampleur sans précédent, menaçant désormais l'existence même de Teyvat.</p>
  
 				<div class="resume">
 					<h3>Résumé de l'histoire</h3>
-					<p>À son arrivée à Mondstadt, le Voyageur découvre que Dvalin, autrefois protecteur de 
-						la cité, est devenu hostile sous l'influence de l'Ordre de l'Abîme. Avec l'aide de Venti, Jean et 
-						Diluc, il tente de libérer le dragon de la corruption qui le tourmente.
+					<p>Le Voyageur découvre progressivement les ambitions de la Tsarine et les raisons pour lesquelles les Fatui cherchent 
+						à rassembler les Gnoses des sept Archons. Le conflit contre l'ordre divin conduit à une confrontation avec Ronova, 
+						la Maîtresse de la mort.
 						<br>
-						Au terme de leur aventure, ils parviennent à purifier Dvalin et à rétablir la paix à Mondstadt. 
-						Cependant, Venti, qui n'est autre que Barbatos, l'Archon Anémo, se fait dérober sa Gnose par
-						Signora, membre des Fatui. Le Voyageur poursuit alors son périple vers Liyue, dans 
-						l'espoir d'obtenir de nouvelles informations sur son proche disparu.</p>
-				</div>
-				<div class="images">
-				<img src="images/fontaine.jpg" alt="paysage de Fontaine" class="image">
-				<img src="images/inazuma.jpg" alt="Paysage d'Inazuma" class="image">
-				</div>
-			</div>
-			<div class="aspect">
-				<div class="titre">
-					<h2>PROLOGUE MONDSTADT</h2>
-					<h3>Le Voyageur qui attrapa le vent</h3>
-					<hr>
-				</div>
-				
-                <img src="images/fontaine.jpg" alt="paysage de Fontaine" class="image img_global">
-                
-				<p class="description">Le voyage commence à Mondstadt, la cité de la liberté, protégée par Barbatos,
-					 l'Archon Anémo. Accompagné de Paimon, le Voyageur part à la recherche de son frère ou de sa sœur 
-					 disparu(e). Cependant, la région est menacée par un mystérieux dragon nommé Dvalin.</p>
- 
-				<div class="resume">
-					<h3>Résumé de l'histoire</h3>
-					<p>À son arrivée à Mondstadt, le Voyageur découvre que Dvalin, autrefois protecteur de 
-						la cité, est devenu hostile sous l'influence de l'Ordre de l'Abîme. Avec l'aide de Venti, Jean et 
-						Diluc, il tente de libérer le dragon de la corruption qui le tourmente.
+						Après sa défaite, Ronova active un clou du jugement, déclenchant un phénomène appelé sanctification des terres. 
+						Ce processus menace de ramener Teyvat à son état originel, entraînant la disparition de la civilisation humaine.
 						<br>
-						Au terme de leur aventure, ils parviennent à purifier Dvalin et à rétablir la paix à Mondstadt. 
-						Cependant, Venti, qui n'est autre que Barbatos, l'Archon Anémo, se fait dérober sa Gnose par
-						Signora, membre des Fatui. Le Voyageur poursuit alors son périple vers Liyue, dans 
-						l'espoir d'obtenir de nouvelles informations sur son proche disparu.</p>
+						Face à cette catastrophe, la Tsarine rassemble les représentants des Sept Nations. Avec l'aide de leurs compagnons, 
+						ils accomplissent six épreuves d'usurpation, suspendent la propagation du phénomène et accèdent enfin à Celestia.
+						<br>	
+						Ils y rencontrent Nukvah, une matrice de calcul qui fonctionne en l'absence de l'ordre divin. Celle-ci leur 
+						révèle que les civilisations de Teyvat sont soumises à des cycles de destruction et de reconstruction. 
+						Malgré leur réussite aux épreuves, la réinitialisation du monde n'est pas annulée : seuls quarante-deux jours
+						 leur sont accordés pour trouver une solution.
+						<br>
+						L'avenir de Teyvat reste ainsi incertain.
+						<br>
+
+						<i>Ce chapitre est encore en cours. Ce résumé présente les événements connus jusqu'à la version 7.2 du jeu.</i></p>
+				</div>
+				<div class="illustration">
+					<figure>
+						<img src="images/histoires/Snezhnaya_histoire1.webp" alt="Ronova activant le clou du jugement" class="image">
+						<figcaption>L'activation du clou du jugement</figcaption>
+					</figure>
+					<figure>
+						<img src="images/histoires/Snezhnaya_histoire2.webp" alt="Le Voyageur et ses compagnons face à Nukvah" class="image">
+						<figcaption>La confrontation avec Nukvah à Celestia</figcaption>
+					</figure>
 				</div>
 			</div>
 		</div>

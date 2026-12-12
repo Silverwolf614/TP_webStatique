@@ -1,0 +1,73 @@
+:root {
+    --couleur-fond: #f5f1e8;
+    --couleur-surface: #e4dccb;
+    --couleur-decoration: #b49a65;
+    --couleur-texte: #454d59;
+}
+.menu ul{
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    font-family: "Lucida Console", "Courier New", monospace;
+}
+
+.menu a {
+    color:white;
+    text-decoration: none;
+}
+
+.menu img {
+    height: 40px;
+    width: auto;
+    margin-left: 10px;
+}
+
+.menu{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    /*Un couleur à tester #D5C9B4*/
+    background-color: var(--couleur-texte);
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 100;
+}
+
+@media (max-width: 768px){
+    .menu ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+#logo {
+    margin-left: 5px;
+}
+
+
+
+footer {
+    background-color: var(--couleur-texte);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding-bottom: 20px;
+    color: #FFFFFF;
+}
+footer h3{
+    margin-bottom: 0;
+    font-size: 20px;
+}
+footer ul {
+    margin: 0;
+    list-style: none;
+}
+footer a {
+    color:white;
+    text-decoration: none;
+    
+}
+footer li {
+    font-size: 16px;
+}
