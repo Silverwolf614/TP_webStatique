@@ -39,10 +39,17 @@ a:hover {
 .intro p{
     max-width: 800px;
     margin: 20px auto;
-    
-    
 }
+h1 {
+ font-size: 200%; 
+ color: #D4AF37; 
+ text-align: center;
+ }
 
+.contenu {
+    max-width: 1200px;
+    margin: 0 auto;
+}
 .aspect {
     display: grid;
     gap: 5px;
@@ -92,11 +99,10 @@ a:hover {
 }
 
 .carte{
-    padding-left: 5px;
-    padding-right: 10px;
+    padding: 10px;
     background-color: #e4dccb;
-    border-radius: 16px;
-    align-items: center;
+    border-radius: 12px;
+    align-self: start;
     transition: transform 0.3 ease;
 }
 .carte:hover {
@@ -104,13 +110,37 @@ a:hover {
 }
 .carte h3 {
     text-align: center;
-    margin: 0;
+    margin: 8px 0;
 }
 .carte p{
     background-color: #f5f1e8;
     font-size: 16px;
     border-radius: 5px;
     padding: 5px;
+}
+
+
+@media (max-width: 1200px) {
+    .personnages {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .carte .image {
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+    }
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.info img {
+    width: 20px;
+    height: 20px;
 }
 .images summary{
     list-style: none;
@@ -119,9 +149,12 @@ a:hover {
 
 .indicateur {
     cursor: pointer;
-    color: #ffffff;
-    padding: 5px, 5px;
+    color: #514632;
+    background-color: #f5f1e8;
+    padding: 8px;
+    border-radius: 6px;
     text-align: center;
+    font-size: 16px;
 }
 
 .indicateur span {

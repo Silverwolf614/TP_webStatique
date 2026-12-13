@@ -4,7 +4,7 @@
 }
 */
 html {
-    background-color: #f5f1e8;
+    background-color: var(--couleur-surface);
     font-family: "Segoe UI", Arial, sans-serif;
     color: var(--couleur-texte);
 }
@@ -20,8 +20,12 @@ body {
 }
 main {
     flex: 1;
-    max-width: 1200px;
+    max-width: 1600px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 10px;
 }
 
 
@@ -119,14 +123,15 @@ a:hover {
     background-color: var(--couleur-fond);
     padding: 10px 10px;
     justify-content: space-between;
-    border: 2px solid gray;
     font-family: Georgia, 'Times New Roman', Times, serif;
-
+    border: 2px solid var(--couleur-surface);
+    border-radius: 10px;
 }
 
 
 .inverse {
     background-color: var(--couleur-surface);
+    border: 2px solid var(--couleur-fond);
 }
 
 @media (max-width: 768px){
@@ -147,8 +152,10 @@ a:hover {
 
 .description {
     font-size: 17px;
+    margin: auto 0;
 }
 .description h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     font-size: 13px;
 }
@@ -157,14 +164,27 @@ a:hover {
     font-size: 32px;
 }
 .description p {
+    line-height: 1.6;
     max-width: 600px;
     margin: 10px auto;
     font-size: 17px;
 }
 
 .description p a {
+    border: 1px solid var(--couleur-decoration);
+    border-radius: 8px;
     font-size: 16px;
+    padding: 10px 24px;
+    color: #79643C;
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
+
+.description p a:hover {
+    color: white;
+    background-color: var(--couleur-decoration);
+}
+
 
 .description hr {
     width: 50px;
@@ -172,6 +192,10 @@ a:hover {
     border-top: 2px solid var(--couleur-decoration);
     margin: 10px 0;
 }
+.apropos {
+    text-align: center;
+}
+
 .gallery {
     display: grid;
     box-sizing: border-box;
@@ -185,21 +209,22 @@ a:hover {
     grid-template-columns: 1fr 1fr 1fr;
 }
 
+
 .paysages {
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: 2fr 1fr;
 
 }
-
+.majeur {
+    grid-column: span 2;
+}
 .image {
-    grid-column: span 1;
-    grid-row: span 1;
     width: 100%;
     height: auto;
     object-fit: cover;
     border-radius: 16px;
     border: 2px, solid, gray;
-    transition: transform 0.3 ease;
+    transition: transform 0.3s ease;
 }
 .image:hover {
     transform: scale(1.05);
