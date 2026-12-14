@@ -30,8 +30,8 @@
 
 html {
     font-size: 20px;
-    background-color: #f5f1e8;
-    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--creme);
+
 }
 
 body {
@@ -68,7 +68,7 @@ body {
 
 .sommaire a{
     display: inline-block;
-    background-color: var(--couelur-fond);
+    background-color: var(--creme);
     padding: 12px 32px;
     border-radius: 10px;
     border: 2px solid var(--theme-color);
@@ -82,11 +82,11 @@ body {
     background-color: var(--theme-color);
 }
 .timeline {
-    border-left: 3px solid var(--couleur-decoration);
+    border-left: 3px solid var(--dore);
     padding-left: 30px;
     flex: 1;
     display: grid;
-    grid-template-rows: auto;
+
     gap: 10px;
     max-width: 1100px;
     margin: 0 auto;
@@ -103,12 +103,17 @@ body {
         "resume resume"
         "illustration illustration";
     gap: 10px;
-    color: #454D59;
-    background-color: #e4dccb;
-    margin: 10px 10px;
-    padding: 10px 10px;
+    color: var(--gris);
+    background-color: var(--beige);
+    margin: 10px;
+    padding: 10px;
     justify-content: space-between;
     border-radius: 15px;
+    scroll-margin-top: 80px;
+}
+
+.chapitre > .image {
+    grid-area: image;
 }
 
 @media screen and (max-width: 768px) {
@@ -137,7 +142,7 @@ body {
     font-size: 18px;
     font-weight: normal;
 }
-hr {
+.titre hr {
     
     width: 100px;
     border: none;
@@ -150,7 +155,6 @@ hr {
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 28px;
 }
-
 .chapitre::before {
     content: "";
     position: absolute;
@@ -212,7 +216,7 @@ figure{
 figcaption {
     text-align: center;
     font-size: 14px;
-    color: #79643c;
+    color: var(--dore-fonce);
     margin-top: 5px;
 }
 

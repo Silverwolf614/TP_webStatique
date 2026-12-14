@@ -45,7 +45,7 @@ main {
     letter-spacing: 1.5px;
 }
 .intro h1 {
-    color: #D4AF37; 
+    color: var(--or); 
     margin: 0;
     font-size: 64px;
 }
@@ -59,7 +59,7 @@ main {
 .bouton a{
     text-align: center;
     display: inline-block;
-    background-color: var(--beige);
+    background-color: var(--beige-fonce);
     padding: 12px 32px;
     border-radius: 10px;
     color: white;
@@ -81,7 +81,9 @@ main {
         min-height: 80vh;
         color: #ffffff;
     }
+
 }
+
 .sub-intro {
     text-align: center; 
     display: flex;
@@ -122,14 +124,14 @@ main {
     padding: 10px 10px;
     justify-content: space-between;
     font-family: Georgia, 'Times New Roman', Times, serif;
-    border: 2px solid var(--couleur-surface);
+    border: 2px solid var(--beige);
     border-radius: 10px;
 }
 
 
 .inverse {
-    background-color: var(--couleur-surface);
-    border: 2px solid var(--couleur-fond);
+    background-color: var(--beige);
+    border: 2px solid var(--creme);
 }
 
 @media screen and (max-width: 768px){
@@ -139,7 +141,7 @@ main {
     .description {
         grid-row: 1;
     }
-    .gallerie {
+    .galerie {
         grid-row: 2;
     }
 
@@ -149,7 +151,6 @@ main {
 }
 
 .description {
-    font-size: 17px;
     margin: auto 0;
 }
 .description h2 {
@@ -169,38 +170,38 @@ main {
 }
 
 .description p a {
-    border: 1px solid var(--couleur-decoration);
+    border: 1px solid var(--dore);
     border-radius: 8px;
     font-size: 16px;
     padding: 10px 24px;
-    color: #79643C;
+    color: var(--dore-fonce);
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
 .description p a:hover {
     color: white;
-    background-color: var(--couleur-decoration);
+    background-color: var(--dore);
 }
 
 
 .description hr {
     width: 50px;
     border: none;
-    border-top: 2px solid var(--couleur-decoration);
+    border-top: 2px solid var(--dore);
     margin: 10px 0;
 }
 .apropos {
     text-align: center;
 }
 
-.gallerie {
+.galerie {
     display: grid;
     box-sizing: border-box;
     gap: 20px;
     width: 100%;
     padding: 15px;
-    border-radius: 16px;
+
 }
 
 .personnages {

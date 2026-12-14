@@ -1,6 +1,6 @@
 html {
     font-size: 20px;
-    background-color: #e4dccb;
+    background-color: var(--beige);
     font-family: "Segoe UI", Arial, sans-serif;
 }
 
@@ -17,7 +17,7 @@ html {
 }
 h1 {
  font-size: 200%; 
- color: #D4AF37; 
+ color: var(--or); 
  text-align: center;
  }
 
@@ -28,7 +28,7 @@ h1 {
 .aspect {
     display: grid;
     gap: 5px;
-    background-color: #f5f1e8;
+    background-color: var(--creme);
     padding: 20px 20px;
 }
 
@@ -74,7 +74,7 @@ h1 {
 
 .carte{
     padding: 10px;
-    background-color: #e4dccb;
+    background-color: var(--beige);
     border-radius: 12px;
     align-self: start;
     transition: transform 0.3s ease;
@@ -87,7 +87,7 @@ h1 {
     margin: 8px 0;
 }
 .carte p{
-    background-color: #f5f1e8;
+    background-color: var(--creme);
     font-size: 16px;
     border-radius: 5px;
     padding: 5px;
@@ -101,8 +101,15 @@ h1 {
     .personnages {
         grid-template-columns: repeat(2, 1fr);
     } 
+    .intro {
+        padding-top: 120px;
+    }
 }
-
+@media screen and (max-width: 480px) {
+    .personnages {
+        grid-template-columns: 1fr;
+    }
+}
 .info {
     display: flex;
     align-items: center;
@@ -121,10 +128,10 @@ h1 {
 
 }
 
-.indicateur {
+.voir-plus {
     cursor: pointer;
     color: #514632;
-    background-color: #f5f1e8;
+    background-color: var(--creme);
     padding: 8px;
     border-radius: 6px;
     text-align: center;
@@ -132,30 +139,30 @@ h1 {
 }
 
 
-.indicateur span:hover{
+.voir-plus span:hover{
     color: #000000;
 }
 
-.presentation {
+.complement {
     margin: 0;
-    background-color: #e4dccb;
+    background-color: var(--beige);
     padding: 15px;
     border-radius: 16px;
 }
-.presentation h2{
+.complement h2{
     margin: 0;
     font-size: 24px;
 }
-.presentation p{
+.complement p{
     margin: 0;
     font-size: 16px;
     
 }
 
-.presentation a {
-    color: #79643c;
+.complement a {
+    color: var(--dore-fonce);
 }
 
-.presentation a:hover {
-    color: #454D59;
+.complement a:hover {
+    color: var(--gris);
 }

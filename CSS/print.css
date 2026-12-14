@@ -5,6 +5,8 @@ header, footer {
 * {
     background: transparent !important;
     color: black !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
 }
 
 body {
@@ -20,7 +22,9 @@ img {
 .intro {
     padding: 0;
 }
-.intro p {
+.page-accueil .intro p,
+.page-personnages .intro p,
+.page-histoire .intro p {
     display: none;
 }
 .aspect {
@@ -28,6 +32,9 @@ img {
 }
 .aspect a {
     display: none;
+
+
+
 }
 /*=====================================
         Styles spécifiques
@@ -59,6 +66,7 @@ img {
         "image nom"
         "image info"
         "image description";
+    break-inside: avoid;
 }
 .carte .image {
     grid-area: image;
@@ -105,4 +113,56 @@ img {
 /*tous les chapitres sauf le premier*/
 .chapitre + .chapitre {
     break-before: page;
+}
+
+/* Régions */
+
+/*J'ai ajouté cette partie pour l'adaptation*/
+.page-regions .intro {
+    margin: 0;
+    padding: 0;
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.page-regions .intro h1 {
+    font-size: 32pt;
+}
+
+.page-regions .intro p {
+    font-size: 12pt;
+    line-height: 1.6;
+}
+
+.region {
+        break-inside: avoid;
+        flex-direction: column;
+        margin: 0;
+        padding: 10px;
+        font-size: 160%;
+    }
+.paysage {
+    border: none;
+}
+
+/* Présentation */
+
+.infos {
+    grid-template-columns: 100%;
+    grid-template-rows: auto;
+}
+.categorie h2 {
+    margin: 0;
+    padding: 0;
+}
+.categorie p {
+    padding-top: 10px;
+    margin: 0;
+    border-top: dimgrey solid;
+}
+.categorie-groupe {
+    grid-template-columns: 100%;
+    grid-template-rows: auto;
 }
