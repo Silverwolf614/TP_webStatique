@@ -26,7 +26,7 @@ header {
 .menu{
     display: flex;
     justify-content: space-between;
-    background-color: #454D59;;
+    background-color: var(--gris);
     font-family: "Lucida Console", "Courier New", monospace;
     align-items: center;
 }
@@ -58,8 +58,8 @@ header {
 }
 
 footer {
-    background-color: var(--couleur-texte);
-    color: var(--couleur-surface);
+    background-color: var(--gris);
+    color: var(--beige);
     /* top 40 bottom 20 left and right 30*/
     padding: 40px 30px 20px;
 }
@@ -75,12 +75,12 @@ footer ul {
     list-style: none;
 }
 footer a {
-    color: var(--couleur-surface);
+    color: var(--beige);
     text-decoration: none;
 }
 
 footer a:hover {
-    color: var(--couleur-decoration);
+    color: var(--dore);
 }
 
 footer p {
@@ -106,7 +106,7 @@ footer li {
     width: 100%;
     margin: 0;
     grid-column: 1 / -1;
-    border: 1px solid var(--couleur-decoration);
+    border: 1px solid var(--dore);
 }
 
 .footer-bottom {

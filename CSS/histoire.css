@@ -151,10 +151,6 @@ hr {
     font-size: 28px;
 }
 
-.chapitre .image-introduction {
-    grid-area: image;
-}
-
 .chapitre::before {
     content: "";
     position: absolute;

@@ -4,9 +4,9 @@
 }
 */
 html {
-    background-color: var(--couleur-surface);
+    background-color: var(--beige);
     font-family: "Segoe UI", Arial, sans-serif;
-    color: var(--couleur-texte);
+    color: var(--gris);
 }
 
 
@@ -37,10 +37,10 @@ main {
     padding-bottom: 40px;
     padding-top: 60px;
     text-align: center;
-    background-color: var(--couleur-surface);
+    background-color: var(--beige);
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
-.intro .p1{
+.intro .surtitre{
     font-size: 14px;
     letter-spacing: 1.5px;
 }
@@ -49,7 +49,7 @@ main {
     margin: 0;
     font-size: 64px;
 }
-.intro .p2 {
+.intro .sous-titre {
     font-size: 22px;
 }
 
@@ -59,7 +59,7 @@ main {
 .bouton a{
     text-align: center;
     display: inline-block;
-    background-color: #b49a65;
+    background-color: var(--beige);
     padding: 12px 32px;
     border-radius: 10px;
     color: white;
@@ -111,14 +111,14 @@ main {
     
     width: 50px;
     border: none;
-    border-top: 4px solid var(--couleur-decoration);
+    border-top: 4px solid var(--dore);
     
 }
 .aspect {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
     gap: 20px;
-    background-color: var(--couleur-fond);
+    background-color: var(--creme);
     padding: 10px 10px;
     justify-content: space-between;
     font-family: Georgia, 'Times New Roman', Times, serif;
@@ -139,7 +139,7 @@ main {
     .description {
         grid-row: 1;
     }
-    .gallery {
+    .gallerie {
         grid-row: 2;
     }
 
@@ -194,7 +194,7 @@ main {
     text-align: center;
 }
 
-.gallery {
+.gallerie {
     display: grid;
     box-sizing: border-box;
     gap: 20px;
