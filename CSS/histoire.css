@@ -41,33 +41,20 @@ body {
     flex-direction: column;
 }
 
-h1 {
- font-size: 200%; 
- color: #D4AF37; 
- text-align: center;
- }
-
-a:hover {
- color: #0A1128;
- text-decoration: none;
-}
-
-.p1 {
-    text-align: center;
-}
-
 .intro{
     margin: 0;
     padding-bottom: 20px;
     padding-top: 60px;
+    text-align: center;
 
 }
-
 .intro p{
     max-width: 800px;
     margin: 20px auto;
-    text-align: center;
-    
+    text-align: center;   
+}
+.intro h1{
+    font-size: 36px;
 }
 .sommaire {
     display: flex;
@@ -125,7 +112,7 @@ a:hover {
     border-radius: 15px;
 }
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
     .chapitre {
         grid-template-columns: 1fr;
         grid-template-areas: 
@@ -136,7 +123,7 @@ a:hover {
             "illustration";
     }
 }
-@media (max-width: 1200px) {
+@media screen and (max-width: 1200px) {
     .timeline {
         margin-left: 30px;
     }
@@ -182,7 +169,7 @@ hr {
 }
 
 
-@media (max-width: 768px){
+@media screen and (max-width: 768px){
     .intro {
         padding-top: 120px;
     }
@@ -204,6 +191,9 @@ hr {
     margin-top: 0;
     border-top: 1px solid #c4b69c;
     
+}
+.resume h3{
+    font-size: 21px;
 }
 .resume p {
     
@@ -235,6 +225,8 @@ figcaption {
     width: 100%;
     height: auto;
     object-fit: cover;
+    align-self: stretch;
     border-radius: 16px;
     border: 2px, solid, gray;
 }
+

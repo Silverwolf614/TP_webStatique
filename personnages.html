@@ -5,13 +5,10 @@
     	<meta charset="UTF-8">
     	<title>Genshin</title>
 		<link rel="icon" type="image/png" href="images/favicon.png">
-    	<link href="CSS/common.css" rel="stylesheet" media="screen">
-		<link href="CSS/personnages.css" rel="stylesheet" media="screen">
-	 	<!-- J'ai repris le fichier de TP2 come base, donc dans le fichier css
-			peut être il reste des styles non utilisés, donc tkt pas si tu vois
-			un style et tu ne le trouve pas dans l'affichage  -->
-		<!-- Je l'ai fait à moitié de l'écran, je suis d'accord que le 
-		 	résultat est horrible en plein écran, donc à voir-->
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link href="CSS/common.css" rel="stylesheet" media="screen">
+    	<link href="CSS/personnages.css" rel="stylesheet" media="screen">
+
    </head>
 
 
@@ -24,7 +21,7 @@
 				<li><a href="regions.html">Régions</a></li>
 				<li><a href="personnages.html">Personnages</a></li>
 				<li><a href="histoire.html">Histoire</a></li>
-				<li><a href="">A propos</a></li>
+				<li><a href="presentation.html">A propos</a></li>
 			</ul>
 
 		</header>
@@ -131,47 +128,54 @@
 					</div>
 					
 					<div class="carte">
-						<img src="images/characters/Zhongli.webp" alt="Anastasya" class="image">
+						<img src="images/characters/Zhongli.webp" alt="Zhongli" class="image">
 						<h3>Zhongli</h3>
 						<div class="info">
-							<img src="images/elements/geo.svg" alt="cryo">
+							<img src="images/elements/geo.svg" alt="geo">
 							<span>Geo · Liyue</span>
 						</div>
 						<details>
 							<summary class="indicateur"> 
 								<span>Voir plus</span>	
 							</summary>
-							<p>Archon de Geo</p>
+							<p>Zhongli, autrefois connu sous le nom de Morax, est
+								 l'ancien Archon Géo de Liyue. Après avoir renoncé
+								  à son rôle de divinité protectrice, il mène une vie 
+								  parmi les mortels en tant que consultant du Funérarium Wangsheng.</p>
 						</details>
 					</div>
 
 					<div class="carte">
-						<img src="images/characters/Anastasya.webp" alt="Anastasya" class="image">
-						<h3>Anastasya</h3>
+						<img src="images/characters/Jean.webp" alt="Jean" class="image">
+						<h3>Jean</h3>
 						<div class="info">
-							<img src="images/elements/cryo.svg" alt="cryo">
-							<span>Cryo · Snezhnaya</span>
+							<img src="images/elements/anemo.svg" alt="anemo">
+							<span>Anemo · Mondstadt</span>
 						</div>
 						<details>
 							<summary class="indicateur"> 
 								<span>Voir plus</span>	
 							</summary>
-							<p>Archon de Cryo</p>
+							<p>Jean est la grande maîtresse intérimaire de l'Ordre de Favonius à Mondstadt.
+								 Dévouée et consciencieuse, elle assume ses nombreuses responsabilités avec
+								  sérieux et consacre ses efforts à la protection de la cité et de ses habitants.</p>
 						</details>
 					</div>
 
 					<div class="carte">
-						<img src="images/characters/Anastasya.webp" alt="Anastasya" class="image">
-						<h3>Anastasya</h3>
+						<img src="images/characters/Flins.webp" alt="Flins" class="image">
+						<h3>Flins</h3>
 						<div class="info">
-							<img src="images/elements/cryo.svg" alt="cryo">
-							<span>Cryo · Snezhnaya</span>
+							<img src="images/elements/electro.svg" alt="Electro">
+							<span>Electro · Nod-krai</span>
 						</div>
 						<details>
 							<summary class="indicateur"> 
 								<span>Voir plus</span>	
 							</summary>
-							<p>Archon de Cryo</p>
+							<p>Flins est l'un des Gardiens de lumière de Nod-Krai et veille sur un phare ainsi 
+								qu'un cimetière situés sur une île au nord. Derrière ses manières élégantes et 
+								courtoises se cache un passé mystérieux.</p>
 						</details>
 					</div>
 					
@@ -181,24 +185,39 @@
 		</div>
 		<footer>
 			<div class="footer-content">
-			<div>
-				<h3>A propos</h3>
+				<div>
+					<h3>A propos</h3>
+					<p>Un site consacré à l'univers de Genshin Impact,
+						 permettant de découvrir ses régions, ses personnages 
+						 et son histoire.</p>
+				</div>
+				<div>
+					<h3>Navigation</h3>
+				<ul>
+					<li><a href="accueil.html">Accueil</a></li>
+					<li><a href="regions.html">Régions</a></li>
+					<li><a href="personnages.html">Personnages</a></li>
+					<li><a href="histoire.html">Histoire</a></li>
+					<li><a href="presentation.html">A propos</a></li>
+				</ul>
+				</div>
+				<div>
+					<h3>Sources et crédits</h3>
+				<ul>
+					<li><a href="https://genshin.hoyoverse.com/fr/home">Site officiel</a></li>
+					<li><a href="https://genshin-impact.fandom.com/wiki/Genshin_Impact_Wiki">Genshin Impact Wiki</a></li>
+					<li><a href=""></a></li>
+				</ul>
+				
+				</div>
+				<hr>
+				<p class="footer-bottom">Site non officiel à but pédagogique.
+
+					<br>
+					<br>
+					Les illustrations appartiennent à leurs ayants droit.</p>
 			</div>
-			<div>
-				<h3>Navigation</h3>
-			 <ul>
-				<li>Accueil</li>
-				<li>Régions</li>
-			 </ul>
-			</div>
-			<div>
-				<h3>Sources et crédits</h3>
-			 <ul>
-				<li>Site officiel</li>
-				<li>Genshin Impact Wiki</li>
-			 </ul>
-			</div>
-			</div>
+			
 		</footer>
    </body>
 </html> 

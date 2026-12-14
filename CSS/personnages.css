@@ -5,16 +5,6 @@ html {
 }
 
 
-body {
-    margin: 0;
-    font-size: 100%;
-}
-
-
-a:hover {
- color: #0A1128;
- text-decoration: none;
-}
 
 .bouton{
     display: inline-block;
@@ -118,16 +108,15 @@ h1 {
     border-radius: 5px;
     padding: 5px;
 }
-
+.carte .image {
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+    }
 
 @media (max-width: 1200px) {
     .personnages {
         grid-template-columns: repeat(2, 1fr);
-    }
-    .carte .image {
-        aspect-ratio: 3 / 4;
-        object-fit: cover;
-    }
+    } 
 }
 
 .info {
