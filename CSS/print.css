@@ -17,21 +17,72 @@ img {
     max-width: 100%;
     height: auto;
 }
+.intro {
+    padding: 0;
+}
+.intro p {
+    display: none;
+}
+.aspect {
+    break-inside: avoid;
+}
+.aspect a {
+    display: none;
+}
 /*=====================================
         Styles spécifiques
   =====================================*/
 /* Accueil */
 
-.description p a {
-    display: none;
-}
 
 .sub-intro {
     display: none;
 }
 
-.aspect {
-    break-inside: avoid;
+
+/* Personnage */
+
+
+
+.elements {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 3mm;
+}
+.images.personnages {
+    grid-template-columns: 1fr;
+}
+
+.carte {
+    display: grid;
+    column-gap: 4mm;
+    grid-template-areas: 
+        "image nom"
+        "image info"
+        "image description";
+}
+.carte .image {
+    grid-area: image;
+    height: 36mm;
+
+}
+.carte h3 {
+    grid-area: nom;
+    text-align: left;
+}
+.carte .info {
+    grid-area: info;
+    justify-content: flex-start;
+    margin: 0;
+}
+.carte details {
+    grid-area: description;
+}
+.carte details::details-content {
+    content-visibility: visible;
+    height: auto;
+}
+.carte summary {
+    display: none;
 }
 /* Histoire */
 
@@ -49,12 +100,7 @@ img {
 .illustration {
     display: none;
 }
-.intro {
-    padding: 0;
-}
-.intro p {
-    display: none;
-}
+
 
 /*tous les chapitres sauf le premier*/
 .chapitre + .chapitre {

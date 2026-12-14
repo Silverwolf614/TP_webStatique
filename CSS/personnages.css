@@ -4,21 +4,6 @@ html {
     font-family: "Segoe UI", Arial, sans-serif;
 }
 
-
-
-.bouton{
-    display: inline-block;
-    background-color: #b49a65;
-    padding: 12px 32px;
-    border-radius: 40px;
-    color: white;
-    text-decoration: none;
-}
-
-.p1 {
-    text-align: center;
-}
-
 .intro{
     margin: 0;
     padding-bottom: 40px;
@@ -48,7 +33,7 @@ h1 {
 }
 
 
-@media (max-width: 768px){
+@media screen and (max-width: 768px){
 
     body {
         font-size: 120%;
@@ -66,8 +51,8 @@ h1 {
     max-width: 1200px;
     text-align: center;
     margin: 20px auto;
+    font-size: 18px;
 }
-
 
 .images {
     display: grid;
@@ -78,13 +63,12 @@ h1 {
 }
 
 .image {
-    grid-column: span 1;
-    grid-row: span 1;
+
     width: 100%;
     height: auto;
     object-fit: cover;
     border-radius: 16px;
-    border: 2px, solid, gray;
+    border: 2px solid gray;
     
 }
 
@@ -93,7 +77,7 @@ h1 {
     background-color: #e4dccb;
     border-radius: 12px;
     align-self: start;
-    transition: transform 0.3 ease;
+    transition: transform 0.3s ease;
 }
 .carte:hover {
     transform: scale(1.01);
@@ -110,10 +94,10 @@ h1 {
 }
 .carte .image {
         aspect-ratio: 3 / 4;
-        object-fit: cover;
+
     }
 
-@media (max-width: 1200px) {
+@media screen and (max-width: 1200px) {
     .personnages {
         grid-template-columns: repeat(2, 1fr);
     } 
@@ -126,6 +110,7 @@ h1 {
     gap: 8px;
     font-size: 14px;
     margin-bottom: 10px;
+
 }
 .info img {
     width: 20px;
@@ -133,7 +118,7 @@ h1 {
 }
 .images summary{
     list-style: none;
-    position: relative;
+
 }
 
 .indicateur {
@@ -146,15 +131,12 @@ h1 {
     font-size: 16px;
 }
 
-.indicateur span {
-    border-radius: 5px;
-}
+
 .indicateur span:hover{
     color: #000000;
 }
 
 .presentation {
-    font-size: 24px;
     margin: 0;
     background-color: #e4dccb;
     padding: 15px;
@@ -168,4 +150,12 @@ h1 {
     margin: 0;
     font-size: 16px;
     
+}
+
+.presentation a {
+    color: #79643c;
+}
+
+.presentation a:hover {
+    color: #454D59;
 }

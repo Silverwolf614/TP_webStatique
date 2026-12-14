@@ -1,8 +1,12 @@
 :root {
-    --couleur-fond: #f5f1e8;
-    --couleur-surface: #e4dccb;
-    --couleur-decoration: #b49a65;
-    --couleur-texte: #454d59;
+    --creme: #f5f1e8;
+    --beige: #e4dccb;
+    --beige-fonce: #c4b69c;
+    --dore: #b49a65;
+    --dore-fonce: #79643c;
+    --or: #d4af37;
+    --gris: #454d59;
+
 }
 
 body {
@@ -24,7 +28,6 @@ header {
     justify-content: space-between;
     background-color: #454D59;;
     font-family: "Lucida Console", "Courier New", monospace;
-    display: flex;
     align-items: center;
 }
 .menu ul{
@@ -52,9 +55,6 @@ header {
         grid-template-columns: 1fr 1fr;
     }
 
-}
-#logo {
-    margin-left: 5px;
 }
 
 footer {
@@ -106,7 +106,6 @@ footer li {
     width: 100%;
     margin: 0;
     grid-column: 1 / -1;
-    border: none;
     border: 1px solid var(--couleur-decoration);
 }
 
